@@ -25,6 +25,7 @@ jobs:
         id: build
         uses: geode-sdk/build-geode-mod@main
         with:
+          sdk: nightly
           configure-args: '-DCMAKE_POLICY_VERSION_MINIMUM=3.5'
 
       - name: Upload .geode
